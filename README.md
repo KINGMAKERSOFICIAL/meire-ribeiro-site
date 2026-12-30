@@ -22,7 +22,3 @@ Tudo fica em `index.html`:
 - **WhatsApp da Kingmakers:** `5561992110865` (crédito no rodapé, com mensagem que identifica a origem do contato)
 
 As fotos ficam na raiz, em `.webp`. Os arquivos `*-recorte.webp` têm fundo transparente.
-
-## Fotos dos ensaios
-
-As fotos das famílias ainda não estão neste repositório. Sem elas, o site abre com os espaços de imagem vazios.
